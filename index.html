@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOT WHOT — A WHOT-inspired online multiplayer card game</title>
+<meta name="description" content="NOT WHOT is an indie online multiplayer card game inspired by WHOT, with real-time matches, coin-staked game modes and custom rules. By Chix.dev.">
+<meta name="theme-color" content="#1A1A1A">
+<meta property="og:title" content="NOT WHOT — A WHOT-inspired online multiplayer card game">
+<meta property="og:description" content="NOT WHOT is an indie online multiplayer card game inspired by WHOT, with real-time matches, coin-staked game modes and custom rules. By Chix.dev.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" width="28" height="28">NOT WHOT</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html#features">Features</a></li>
+      <li><a href="index.html#modes">Game modes</a></li>
+      <li><a href="download.html">Download</a></li>
+    </ul>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <!-- LOGO SLOT: drop your logo into assets/ (logo.png + optional logo.webp) or change the paths below -->
+      <h1>
+        <picture>
+          <source srcset="assets/logo.webp" type="image/webp">
+          <img src="assets/logo.png" alt="NOT WHOT" width="1100" height="437" fetchpriority="high">
+        </picture>
+      </h1>
+      <p class="lede">A WHOT-inspired online multiplayer card game</p>
+      <p class="note">// Real-time matches. Virtual coins only. Every move checked by the server.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="download.html">Download</a>
+        <a class="btn btn-ghost" href="#features">Explore Features</a>
+      </div>
+      <dl class="meta">
+        <div><dt>Engine</dt><dd>LÖVE (Lua)</dd></div>
+        <div><dt>Platforms</dt><dd>Linux, Android</dd></div>
+        <div><dt>Server</dt><dd>play.itchix.name.ng</dd></div>
+        <div><dt>Status</dt><dd>In development</dd></div>
+      </dl>
+    </div>
+    <div class="felt" aria-hidden="true">
+      <div class="pc pc-1"><b>1</b><span class="shape">&#9650;</span><em>Hold On</em></div>
+      <div class="pc pc-2"><b>6</b><span class="shape">&#9679;</span><em>Exchange</em></div>
+      <div class="pc pc-3"></div>
+      <p class="felt-cap">Your move.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="features">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>What&rsquo;s in the game</h2>
+      <p>Fast card play with a few house rules of its own.</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="box">
+        <h3>Online multiplayer</h3>
+        <p>Real-time matches run on a dedicated server at <code>play.itchix.name.ng</code>. The server tracks every card, turn and coin, so every table plays by the same rules.</p>
+      </article>
+      <article class="box">
+        <h3>Cross-platform</h3>
+        <p>Built with LÖVE (Lua) for desktop (Linux) and Android.</p>
+        <p>Builds are on the way. Check the <a href="download.html">Download page</a> for status.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="modes">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Four ways to play</h2>
+      <p>Stakes are virtual coins. Take a quick duel, fill a table of four, or team up for the jackpot.</p>
+    </div>
+    <div class="panel-felt">
+      <table class="modes">
+        <caption class="sr">NOT WHOT game modes, entry cost and pot</caption>
+        <thead><tr><th scope="col">Mode</th><th scope="col">Players</th><th scope="col">Entry</th><th scope="col">Pot</th></tr></thead>
+        <tbody>
+          <tr><td class="name">Quick Duel</td><td data-label="Players">1v1</td><td data-label="Entry">50 coins</td><td class="pot" data-label="Pot">100 coins</td></tr>
+          <tr><td class="name">4-Player Match</td><td data-label="Players">4 players</td><td data-label="Entry">50 coins</td><td class="pot" data-label="Pot">200 coins</td></tr>
+          <tr><td class="name">Jackpot 2v2 Teams<small>Pot is split 150 each.</small></td><td data-label="Players">2v2</td><td data-label="Entry">75 coins</td><td class="pot" data-label="Pot">300 coins</td></tr>
+          <tr><td class="name">Private Rooms<small>Friendly games, no stakes.</small></td><td data-label="Players">With friends</td><td data-label="Entry">Free</td><td class="pot" data-label="Pot">No stakes</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="mechanics">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>House rules and progression</h2>
+      <p>Custom mechanics keep each game moving.</p>
+    </div>
+    <div class="grid grid-eq">
+      <article class="box">
+        <h3>Table rules</h3>
+        <p>A fast turn timer keeps play quick, and penalties can stack.</p>
+        <ul class="chips">
+          <li>Fast turn timer</li>
+          <li>Penalty stacking</li>
+          <li class="hot">Last Card</li>
+          <li class="hot">6 Exchange</li>
+          <li class="hot">1 Hold On</li>
+        </ul>
+      </article>
+      <article class="box">
+        <h3>Progression</h3>
+        <p>Hidden XP and levels build up as you play. Log in every day for a 7-day streak.</p>
+        <ol class="streak" aria-label="Daily login streak, day 1 to day 7">
+          <li>1</li><li>2</li><li>3</li><li>4</li><li>5</li><li>6</li><li>7</li>
+        </ol>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap cta-band">
+    <div>
+      <h2>Builds are coming</h2>
+      <p>Android and Linux downloads will appear on the Download page first.</p>
+    </div>
+    <a class="btn btn-primary" href="download.html">Go to Download</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h2>NOT WHOT</h2>
+        <p>An indie multiplayer card game by Chix.dev.</p>
+        <!-- SUPPORT EMAIL: replace support@itchix.name.ng in every file with your final address -->
+        <p>Contact: <a href="mailto:support@itchix.name.ng">support@itchix.name.ng</a></p>
+      </div>
+      <div>
+        <h2>Game</h2>
+        <ul>
+          <li><a href="index.html#features">Features</a></li>
+          <li><a href="index.html#modes">Game modes</a></li>
+          <li><a href="download.html">Download</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Legal</h2>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
+          <li><a href="delete-data.html">Delete your data</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>&copy; 2026 Chix.dev &bull; NOT WHOT</span>
+      <span>More from Chix.dev: <a href="https://chix-dev.name.ng">chix-dev.name.ng</a> &nbsp;|&nbsp; Abuja <span id="abj-clock">--:--</span></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
