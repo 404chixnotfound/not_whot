@@ -75,6 +75,7 @@ h3 { font-size: 1.25rem; line-height: 1.2; letter-spacing: -.02em; margin-bottom
 .meta div { padding: 12px 12px 12px 0; border-bottom: 1px solid var(--line); }
 .meta dt { font: .78rem var(--font-m); color: var(--ink-3); }
 .meta dd { margin: 2px 0 0; font-weight: 500; overflow-wrap: anywhere; }
+.hero .meta div:last-child { grid-column: 1 / -1; }
 .meta-3 { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); margin: 0 0 8px; }
 
 /* Felt table with a fan of cards */
